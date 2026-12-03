@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-26-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -23,6 +23,7 @@
 - [Alternative to Dropbox / Google Drive](#alternative-to-dropbox--google-drive)
 - [Alternative to Premiere / Camtasia](#alternative-to-premiere--camtasia)
 - [Alternative to Ableton Live](#alternative-to-ableton-live)
+- [Alternative to Guitar Pro](#alternative-to-guitar-pro)
 - [Alternative to Outlook](#alternative-to-outlook)
 - [Alternative to Visio / Lucidchart](#alternative-to-visio--lucidchart)
 - [Alternative to UptimeRobot](#alternative-to-uptimerobot)
@@ -101,6 +102,11 @@
 | Tool | What it does |
 | --- | --- |
 | [Device](https://devicedaw.github.io/) | Free open-source DAW for Mac, Windows and Linux - record, arrange and mix whole songs, with export to an Ableton Live set. |
+
+## Alternative to Guitar Pro
+|Tool|What it does|
+| --- | --- |
+|[guitarist.tools](https://guitarist.tools)|MIT guitar practice studio with a tab editor that imports Guitar Pro files, stem separation and amp rigs|
 
 ## Alternative to Outlook
 
