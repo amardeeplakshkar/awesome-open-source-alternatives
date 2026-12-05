@@ -30,7 +30,7 @@
 - [Alternative to Storyblok](#alternative-to-storyblok)
 - [Alternative to AutoCAD](#alternative-to-autocad)
 - [Alternative to Snyk](#alternative-to-snyk)
-- - [Contributing](#contributing)
+- [Contributing](#contributing)
 - [License](#license)
 
 
