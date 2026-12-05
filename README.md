@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-28-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -29,7 +29,8 @@
 - [Alternative to UptimeRobot](#alternative-to-uptimerobot)
 - [Alternative to Storyblok](#alternative-to-storyblok)
 - [Alternative to AutoCAD](#alternative-to-autocad)
-- [Contributing](#contributing)
+- [Alternative to Snyk](#alternative-to-snyk)
+- - [Contributing](#contributing)
 - [License](#license)
 
 
@@ -136,6 +137,12 @@
 | Tool | What it does |
 | --- | --- |
 | [CADCraft](https://getartcraft.com/apps/cadcraft) | Free open-source AutoCAD-style 2D drafting app in Rust with DWG and DXF support and a browser edition |
+
+## Alternative to Snyk
+
+| Tool | What it does |
+| --- | --- |
+| [CybeDefend](https://www.cybedefend.com/en) | Self-hosted open-source security scanning your coding agent runs |
 
 ## Contributing
 
