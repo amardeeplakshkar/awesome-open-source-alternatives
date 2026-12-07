@@ -62,7 +62,7 @@
 | Tool | What it does |
 | --- | --- |
 | [Penpot](https://penpot.app/) | Design and prototyping, open source
-|[OpenPencil](https://openpencil.dev)|open-source design editor that opens and saves Figma .fig files and runs locally with no account.| |
+| [OpenPencil](https://openpencil.dev) | open-source design editor that opens and saves Figma .fig files and runs locally with no account. | |
 
 
 ## Alternative to Microsoft Office
