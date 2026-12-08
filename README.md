@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -50,6 +50,7 @@
 | [Krita](https://krita.org/) | Painting and illustration, loved by artists |
 | [Photopea](https://www.photopea.com/) | Photoshop in the browser |
 | [Blender](https://www.blender.org/) | 3D modelling, animation, rendering free |
+| [PhotoCraft](https://github.com/storytold/photocraft) | Open-source Photoshop-style photo editor in Rust with layers, masks and real PSD files, early alpha |
 
 
 ## Alternative to Illustrator
