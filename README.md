@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -30,6 +30,7 @@
 - [Alternative to Storyblok](#alternative-to-storyblok)
 - [Alternative to AutoCAD](#alternative-to-autocad)
 - [Alternative to Snyk](#alternative-to-snyk)
+- [Alternative to Buffer / Linktree](#alternative-to-buffer--linktree)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -145,6 +146,12 @@
 | Tool | What it does |
 | --- | --- |
 | [CybeDefend](https://www.cybedefend.com/en) | Self-hosted open-source security scanning your coding agent runs |
+
+## Alternative to Buffer / Linktree
+
+| Tool | What it does |
+| --- | --- |
+| [HuhbyteAI](https://huhbyteai.com) | Free MIT self-hosted social media scheduler and link-in-bio page with MCP tools for agents, no paid tier. |
 
 ## Contributing
 
