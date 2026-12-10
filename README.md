@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-32-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -17,6 +17,7 @@
 - [Alternative to Photoshop](#alternative-to-photoshop)
 - [Alternative to Illustrator](#alternative-to-illustrator)
 - [Alternative to Figma](#alternative-to-figma)
+- [Alternative to Miro](#alternative-to-miro)
 - [Alternative to Microsoft Office](#alternative-to-microsoft-office)
 - [Alternative to Slack / Zoom](#alternative-to-slack--zoom)
 - [Alternative to Granola](#alternative-to-granola)
@@ -65,6 +66,12 @@
 | --- | --- |
 | [Penpot](https://penpot.app/) | Design and prototyping, open source
 | [OpenPencil](https://openpencil.dev) | open-source design editor that opens and saves Figma .fig files and runs locally with no account. | |
+
+
+## Alternative to Miro
+| Tool | What it does |
+| --- | --- |
+| [Slatebox](https://slatebox.com/about/) | Free MIT open-source Miro-style team canvas with unlimited boards and MCP for agents |
 
 
 ## Alternative to Microsoft Office
