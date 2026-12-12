@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-32-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -18,6 +18,7 @@
 - [Alternative to Illustrator](#alternative-to-illustrator)
 - [Alternative to Figma](#alternative-to-figma)
 - [Alternative to Miro](#alternative-to-miro)
+- [Alternative to Jira](#alternative-to-jira)
 - [Alternative to Microsoft Office](#alternative-to-microsoft-office)
 - [Alternative to Slack / Zoom](#alternative-to-slack--zoom)
 - [Alternative to Granola](#alternative-to-granola)
@@ -74,6 +75,12 @@
 | [Slatebox](https://slatebox.com/about/) | Free MIT open-source Miro-style team canvas with unlimited boards and MCP for agents |
 
 
+## Alternative to Jira
+| Tool | What it does |
+| --- | --- |
+| [OpenBoard](https://igorsyrbu.github.io/openboard/) | Free MIT Mac project board for one person with local SQLite data and MCP agent support, no account |
+
+
 ## Alternative to Microsoft Office
 | Tool | What it does |
 | --- | --- |
@@ -124,6 +131,7 @@
 | Tool | What it does |
 | --- | --- |
 | [Thunderbird](https://www.thunderbird.net/) | Free email, calendar, contacts |
+| [Minimail](https://github.com/riseandignite/minimail) | Free MIT keyboard-driven Mac inbox for several Gmail accounts, runs locally with agent and MCP access |
 
 ## Alternative to Visio / Lucidchart
 
