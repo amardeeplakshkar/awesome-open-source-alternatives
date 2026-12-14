@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-36-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-37-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -35,6 +35,7 @@
 - [Alternative to Snyk](#alternative-to-snyk)
 - [Alternative to Buffer / Linktree](#alternative-to-buffer--linktree)
 - [Alternative to Jobber](#alternative-to-jobber)
+- [Alternative to Vercel](#alternative-to-vercel)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -181,6 +182,12 @@
 | Tool | What it does |
 | --- | --- |
 | [Crewtavo](https://crewtavo.com/) | Free AGPL field service software for quotes, scheduling, crews and invoicing that you self-host, with no per-seat fees |
+
+## Alternative to Vercel
+
+| Tool | What it does |
+| --- | --- |
+| [Temps](https://temps.sh/blog/introducing-temps-vercel-alternative) | Free MIT / Apache 2.0 self-hosted git-push deploys with analytics, error tracking and uptime monitoring built in |
 
 ## Contributing
 
