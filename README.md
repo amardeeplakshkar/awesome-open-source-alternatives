@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-37-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
 
 
 > Open-source alternatives to paid software. Curated, simple, and free to use - one line per entry.
@@ -36,6 +36,7 @@
 - [Alternative to Buffer / Linktree](#alternative-to-buffer--linktree)
 - [Alternative to Jobber](#alternative-to-jobber)
 - [Alternative to Vercel](#alternative-to-vercel)
+- [Alternative to LangSmith](#alternative-to-langsmith)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -188,6 +189,12 @@
 | Tool | What it does |
 | --- | --- |
 | [Temps](https://temps.sh/blog/introducing-temps-vercel-alternative) | Free MIT / Apache 2.0 self-hosted git-push deploys with analytics, error tracking and uptime monitoring built in |
+
+## Alternative to LangSmith
+
+| Tool | What it does |
+| --- | --- |
+| [PandaProbe](https://github.com/chirpz-ai/pandaprobe) | Free AGPL self-hosted agent tracing, evals and Reflect fixes, cloud free tier with no card |
 
 ## Contributing
 
