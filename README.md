@@ -2,18 +2,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-39-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 38 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 39 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 38 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 39 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
-- [Alternative to Notion](#alternative-to-notion) - 4 alternatives
+- [Alternative to Notion](#alternative-to-notion) - 5 alternatives
 - [Alternative to Photoshop](#alternative-to-photoshop) - 5 alternatives
 - [Alternative to Illustrator](#alternative-to-illustrator) - 1 alternative
 - [Alternative to Figma](#alternative-to-figma) - 2 alternatives
@@ -49,6 +49,7 @@
 | [AFFiNE](https://affine.pro/) | Docs, whiteboards and databases in one app |
 | [Joplin](https://joplinapp.org/) | Markdown notes with encrypted sync |
 | [Obsidian](https://obsidian.md/) | Linked Markdown notes, stored locally |
+| [Knovum](https://knovum.app/) | Notes, PDFs and recordings searchable on your own machine |
 
 
 ## Alternative to Photoshop
