@@ -4,10 +4,13 @@
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Entries](https://img.shields.io/badge/entries-42-orange.svg)]()
 
+
 > Open-source alternatives to paid software: 42 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+
 
 ## Why This List
 "Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 42 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+
 
 ## Contents
 - [Alternative to Notion](#alternative-to-notion) - 5 alternatives
@@ -40,6 +43,7 @@
 - [Contributing](#contributing)
 - [License](#license)
 
+
 ## Alternative to Notion
 | | Tool | What it does |
 | --- | --- |
@@ -48,6 +52,7 @@
 | [Joplin](https://joplinapp.org/) | Markdown notes with encrypted sync |
 | [Obsidian](https://obsidian.md/) | Linked Markdown notes, stored locally |
 | [Knovum](https://knovum.app/) | Notes, PDFs and recordings searchable on your own machine |
+
 
 ## Alternative to Photoshop
 | | Tool | What it does |
@@ -58,10 +63,12 @@
 | [Blender](https://www.blender.org/) | 3D modelling, animation, rendering free |
 | [PhotoCraft](https://github.com/storytold/photocraft) | Open-source Photoshop-style photo editor in Rust with layers, masks and real PSD files, early alpha |
 
+
 ## Alternative to Illustrator
 | | Tool | What it does |
 | --- | --- |
 | [Inkscape](https://inkscape.org/) | Vector editor for logos, illustrations |
+
 
 ## Alternative to Figma
 | | Tool | What it does |
@@ -69,10 +76,12 @@
 | [Penpot](https://penpot.app/) | Design and prototyping, open source
 | [OpenPencil](https://openpencil.dev) | open-source design editor that opens and saves Figma .fig files and runs locally with no account. | |
 
+
 ## Alternative to Miro
 | | Tool | What it does |
 | --- | --- |
 | [Slatebox](https://slatebox.com/about/) | Free MIT open-source Miro-style team canvas with unlimited boards and MCP for agents |
+
 
 ## Alternative to Jira
 | | Tool | What it does |
@@ -85,6 +94,7 @@
 | --- | --- |
 | [LibreOffice](https://www.libreoffice.org/) | Full office suite, Word-compatible |
 | [ONLYOFFICE](https://www.onlyoffice.com/) | Office editors with real-time collaboration |
+
 
 ## Alternative to Slack / Zoom
 | | Tool | What it does |
@@ -150,9 +160,9 @@
 
 ## Alternative to Storyblok
 
-| Tool | What it does
-| --- | ---
-| [Velocity CMS](https://deployvelocity.com/cms) | Open-source CMS for Astro with on-page editing |
+| Tool | What it does 
+| --- | --- 
+| [Velocity CMS](https://deployvelocity.com/cms) | Open-source CMS for Astro with on-page editing | 
 
 ## Alternative to AutoCAD
 
