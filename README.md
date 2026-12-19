@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-42-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-43-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 42 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 43 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 42 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 43 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -39,6 +39,7 @@
 - [Alternative to LangSmith](#alternative-to-langsmith) - 1 alternative
 - [Alternative to Intercom](#alternative-to-intercom) - 1 alternative
 - [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 1 alternative
+- [Alternative to Arc](#alternative-to-arc) - 1 alternative
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -210,6 +211,12 @@
 | | Tool | What it does |
 | --- | --- |
 | [Freefall](https://github.com/walidboulanouar/freefall) | Free MIT voice and screen agent for Mac that works with any model, the open-source Skydive alternative |
+
+## Alternative to Arc
+
+| | Tool | What it does |
+| --- | --- |
+| [Cra](https://crabrowser.app) | Free MIT open-source Arc replacement for Mac with spaces, pinned tabs and split view |
 
 ## Related Lists
 
