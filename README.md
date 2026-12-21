@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-45-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-46-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 45 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 46 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 45 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 46 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -38,7 +38,7 @@
 - [Alternative to Vercel](#alternative-to-vercel) - 1 alternative
 - [Alternative to LangSmith](#alternative-to-langsmith) - 1 alternative
 - [Alternative to Intercom](#alternative-to-intercom) - 1 alternative
-- [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 2 alternatives
+- [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 3 alternatives
 - [Alternative to Arc](#alternative-to-arc) - 1 alternative
 -  [Alternative to UU Remote](#alternative-to-uu-remote) - 1 alternative
 - [Related Lists](#related-lists)
@@ -213,6 +213,7 @@
 | --- | --- |
 | [Freefall](https://github.com/walidboulanouar/freefall) | Free MIT voice and screen agent for Mac that works with any model, the open-source Skydive alternative |
 | [Opensky](https://github.com/saadkamal/opensky) | Free MIT voice and screen agent for Mac, Windows and Linux that works with any model or fully offline, the open-source Skydive alternative |
+| [DeskDive](https://github.com/lymvista/DeskDive) | Free MIT and Apache-2.0 Rust Skydive alternative for Mac, Windows and Linux, any model with local capture and MCP |
 
 ## Alternative to Arc
 
