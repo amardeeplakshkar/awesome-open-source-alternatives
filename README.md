@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-46-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-48-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 46 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 48 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 46 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 48 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -25,6 +25,7 @@
 - [Alternative to Granola](#alternative-to-granola) - 1 alternative
 - [Alternative to Dropbox / Google Drive](#alternative-to-dropbox--google-drive) - 1 alternative
 - [Alternative to Premiere / Camtasia](#alternative-to-premiere--camtasia) - 2 alternatives
+- [Alternative to After Effects](#alternative-to-after-effects) - 1 alternative
 - [Alternative to Ableton Live](#alternative-to-ableton-live) - 1 alternative
 - [Alternative to Guitar Pro](#alternative-to-guitar-pro) - 1 alternative
 - [Alternative to Outlook](#alternative-to-outlook) - 2 alternatives
@@ -38,6 +39,7 @@
 - [Alternative to Vercel](#alternative-to-vercel) - 1 alternative
 - [Alternative to LangSmith](#alternative-to-langsmith) - 1 alternative
 - [Alternative to Intercom](#alternative-to-intercom) - 1 alternative
+ - [Alternative to Zendesk](#alternative-to-zendesk) - 1 alternative
 - [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 3 alternatives
 - [Alternative to Arc](#alternative-to-arc) - 1 alternative
 - [Alternative to UU Remote](#alternative-to-uu-remote) - 1 alternative
@@ -131,6 +133,11 @@
 | [CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop video editor; humans and AI agents edit the same timeline |
 | [OBS Studio](https://obsproject.com/) | Record and stream video free |
 
+## Alternative to After Effects
+| Tool | What it does |
+| --- | --- |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Free Apache 2.0 AI video editor that turns HTML and CSS into MP4 video, an alternative to After Effects |
+
 ## Alternative to Ableton Live
 
 | Tool | What it does |
@@ -207,6 +214,11 @@
 | Tool | What it does |
 | --- | --- |
 | [Chatwoot](https://www.chatwoot.com/) | Free MIT self-hosted customer support inbox, live chat and help centre, an Alternative to Intercom |
+
+## Alternative to Zendesk
+| Tool | What it does |
+| --- | --- |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | Free AGPL self-hosted customer support desk with email, live chat and WhatsApp in one inbox, an alternative to Zendesk |
 
 ## Alternative to OpenAI Skydive
 | Tool | What it does |
