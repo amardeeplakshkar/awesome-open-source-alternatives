@@ -40,7 +40,7 @@
 - [Alternative to Intercom](#alternative-to-intercom) - 1 alternative
 - [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 3 alternatives
 - [Alternative to Arc](#alternative-to-arc) - 1 alternative
--  [Alternative to UU Remote](#alternative-to-uu-remote) - 1 alternative
+- [Alternative to UU Remote](#alternative-to-uu-remote) - 1 alternative
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -75,8 +75,8 @@
 ## Alternative to Figma
 | | Tool | What it does |
 | --- | --- |
-| [Penpot](https://penpot.app/) | Design and prototyping, open source
-| [OpenPencil](https://openpencil.dev) | open-source design editor that opens and saves Figma .fig files and runs locally with no account. | |
+| [Penpot](https://penpot.app/) | Design and prototyping, open source |
+| [OpenPencil](https://openpencil.dev) | open-source design editor that opens and saves Figma .fig files and runs locally with no account. |
 
 
 ## Alternative to Miro
@@ -138,9 +138,9 @@
 | [Device](https://devicedaw.github.io/) | Free open-source DAW for Mac, Windows and Linux - record, arrange and mix whole songs, with export to an Ableton Live set. |
 
 ## Alternative to Guitar Pro
-|Tool|What it does|
+| Tool | What it does |
 | --- | --- |
-|[guitarist.tools](https://guitarist.tools)|MIT guitar practice studio with a tab editor that imports Guitar Pro files, stem separation and amp rigs|
+| [guitarist.tools](https://guitarist.tools) | MIT guitar practice studio with a tab editor that imports Guitar Pro files, stem separation and amp rigs |
 
 ## Alternative to Outlook
 
@@ -162,7 +162,7 @@
 
 ## Alternative to Storyblok
 
-| Tool | What it does 
+| Tool | What it does |
 | --- | --- 
 | [Velocity CMS](https://deployvelocity.com/cms) | Open-source CMS for Astro with on-page editing | 
 
@@ -204,8 +204,8 @@
 
 ## Alternative to Intercom
 
- | Tool | What it does |
-| --- |  --- |
+| Tool | What it does |
+| --- | --- |
 | [Chatwoot](https://www.chatwoot.com/) | Free MIT self-hosted customer support inbox, live chat and help centre, an Alternative to Intercom |
 
 ## Alternative to OpenAI Skydive
