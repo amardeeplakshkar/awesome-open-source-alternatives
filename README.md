@@ -47,7 +47,7 @@
 
 
 ## Alternative to Notion
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [AppFlowy](https://appflowy.com/) | Open-source workspace, Notion-style |
 | [AFFiNE](https://affine.pro/) | Docs, whiteboards and databases in one app |
@@ -57,7 +57,7 @@
 
 
 ## Alternative to Photoshop
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [GIMP](https://www.gimp.org/) | Full photo editor, free forever |
 | [Krita](https://krita.org/) | Painting and illustration, loved by artists |
@@ -67,39 +67,39 @@
 
 
 ## Alternative to Illustrator
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Inkscape](https://inkscape.org/) | Vector editor for logos, illustrations |
 
 
 ## Alternative to Figma
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Penpot](https://penpot.app/) | Design and prototyping, open source |
 | [OpenPencil](https://openpencil.dev) | open-source design editor that opens and saves Figma .fig files and runs locally with no account. |
 
 
 ## Alternative to Miro
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Slatebox](https://slatebox.com/about/) | Free MIT open-source Miro-style team canvas with unlimited boards and MCP for agents |
 
 
 ## Alternative to Jira
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [OpenBoard](https://igorsyrbu.github.io/openboard/) | Free MIT Mac project board for one person with local SQLite data and MCP agent support, no account |
 | [OpenProject](https://www.openproject.org/) | Free GPL project management with Gantt charts, agile boards and time tracking, self-hosted Community Edition |
 
 ## Alternative to Microsoft Office
-| | Tool | What it does|
+| Tool | What it does |
 | --- | --- |
 | [LibreOffice](https://www.libreoffice.org/) | Full office suite, Word-compatible |
 | [ONLYOFFICE](https://www.onlyoffice.com/) | Office editors with real-time collaboration |
 
 
 ## Alternative to Slack / Zoom
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Mattermost](https://mattermost.com/) | Team chat you can self-host |
 | [Rocket.Chat](https://www.rocket.chat/) | Open-source team chat, self-hosted |
@@ -108,32 +108,32 @@
 
 ## Alternative to Discord
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Rift](https://www.joinrift.app/) | Free open-source Discord-style chat, voice and game streaming where every server is self-hosted and end-to-end encrypted |
 
 ## Alternative to Granola
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Yogurt](https://yogurt.so) | Private AI meeting notes that stay on your computer |
 
 ## Alternative to Dropbox / Google Drive
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Nextcloud](https://nextcloud.com/) | Self-hosted file sync and collaboration |
 
 ## Alternative to Premiere / Camtasia
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop video editor; humans and AI agents edit the same timeline |
 | [OBS Studio](https://obsproject.com/) | Record and stream video free |
 
 ## Alternative to Ableton Live
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Device](https://devicedaw.github.io/) | Free open-source DAW for Mac, Windows and Linux - record, arrange and mix whole songs, with export to an Ableton Live set. |
 
@@ -144,19 +144,19 @@
 
 ## Alternative to Outlook
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Thunderbird](https://www.thunderbird.net/) | Free email, calendar, contacts |
 | [Minimail](https://github.com/riseandignite/minimail) | Free MIT keyboard-driven Mac inbox for several Gmail accounts, runs locally with agent and MCP access |
 
 ## Alternative to Visio / Lucidchart
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [diagrams.net](https://www.diagrams.net/) | Free flowcharts and diagrams online |
 
 ## Alternative to UptimeRobot
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Self-hosted website uptime and response-time monitoring with TLS and domain expiry alerts |
 
@@ -168,37 +168,37 @@
 
 ## Alternative to AutoCAD
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [CADCraft](https://getartcraft.com/apps/cadcraft) | Free open-source AutoCAD-style 2D drafting app in Rust with DWG and DXF support and a browser edition |
 
 ## Alternative to Snyk
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [CybeDefend](https://www.cybedefend.com/en) | Self-hosted open-source security scanning your coding agent runs |
 
 ## Alternative to Buffer / Linktree
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [HuhbyteAI](https://huhbyteai.com) | Free MIT self-hosted social media scheduler and link-in-bio page with MCP tools for agents, no paid tier. |
 
 ## Alternative to Jobber
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Crewtavo](https://crewtavo.com/) | Free AGPL field service software for quotes, scheduling, crews and invoicing that you self-host, with no per-seat fees |
 
 ## Alternative to Vercel
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Temps](https://temps.sh/blog/introducing-temps-vercel-alternative) | Free MIT / Apache 2.0 self-hosted git-push deploys with analytics, error tracking and uptime monitoring built in |
 
 ## Alternative to LangSmith
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [PandaProbe](https://github.com/chirpz-ai/pandaprobe) | Free AGPL self-hosted agent tracing, evals and Reflect fixes, cloud free tier with no card |
 
@@ -209,7 +209,7 @@
 | [Chatwoot](https://www.chatwoot.com/) | Free MIT self-hosted customer support inbox, live chat and help centre, an Alternative to Intercom |
 
 ## Alternative to OpenAI Skydive
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Freefall](https://github.com/walidboulanouar/freefall) | Free MIT voice and screen agent for Mac that works with any model, the open-source Skydive alternative |
 | [Opensky](https://github.com/saadkamal/opensky) | Free MIT voice and screen agent for Mac, Windows and Linux that works with any model or fully offline, the open-source Skydive alternative |
@@ -217,13 +217,13 @@
 
 ## Alternative to Arc
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [Cra](https://crabrowser.app) | Free MIT open-source Arc replacement for Mac with spaces, pinned tabs and split view |
 
 ## Alternative to UU Remote
 
-| | Tool | What it does |
+| Tool | What it does |
 | --- | --- |
 | [OpenUU](https://github.com/onekb/OpenUU) | Free MIT remote desktop that puts a single app from another computer on your screen as a real window |
 
