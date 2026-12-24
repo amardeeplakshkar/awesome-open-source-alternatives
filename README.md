@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-48-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-50-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 48 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 50 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 48 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 50 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -43,6 +43,8 @@
 - [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 3 alternatives
 - [Alternative to Arc](#alternative-to-arc) - 1 alternative
 - [Alternative to UU Remote](#alternative-to-uu-remote) - 1 alternative
+- [Alternative to Adobe Acrobat](#alternative-to-adobe-acrobat) - 1 alternative
+- [Alternative to CapCut](#alternative-to-capcut) - 1 alternative
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -238,6 +240,18 @@
 | Tool | What it does |
 | --- | --- |
 | [OpenUU](https://github.com/onekb/OpenUU) | Free MIT remote desktop that puts a single app from another computer on your screen as a real window |
+
+## Alternative to Adobe Acrobat
+
+| Tool | What it does |
+| --- | --- |
+| [Paperbat](https://github.com/TargetZero1/paperbat) | Free MIT offline PDF editor that edits text in place, exports Word and redacts, an alternative to Adobe Acrobat |
+
+## Alternative to CapCut
+
+| Tool | What it does |
+| --- | --- |
+| [Concat](https://github.com/jub0t/Concat) | Free AGPL video editor with local captions, voice cloning and 4K export, an alternative to CapCut |
 
 ## Related Lists
 
