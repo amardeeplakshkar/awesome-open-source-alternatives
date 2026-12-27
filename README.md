@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-53-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-55-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 53 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 55 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 53 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 55 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -22,7 +22,7 @@
 - [Alternative to Microsoft Office](#alternative-to-microsoft-office) - 2 alternatives
 - [Alternative to Slack / Zoom](#alternative-to-slack--zoom) - 4 alternatives
 - [Alternative to Discord](#alternative-to-discord) - 1 alternative
-- [Alternative to Granola](#alternative-to-granola) - 1 alternative
+- [Alternative to Granola](#alternative-to-granola) - 2 alternatives
 - [Alternative to Dropbox / Google Drive](#alternative-to-dropbox--google-drive) - 1 alternative
 - [Alternative to Premiere / Camtasia](#alternative-to-premiere--camtasia) - 2 alternatives
 - [Alternative to After Effects](#alternative-to-after-effects) - 1 alternative
@@ -48,6 +48,7 @@
 - [Alternative to XBOW](#alternative-to-xbow) - 1 alternative
 - [Alternative to Blender](#alternative-to-blender) - 1 alternative
 - [Alternative to Google Photos](#alternative-to-google-photos) - 1 alternative
+- [Alternative to JetBrains Rider](#alternative-to-jetbrains-rider) - 1 alternative
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -124,6 +125,7 @@
 | Tool | What it does |
 | --- | --- |
 | [Yogurt](https://yogurt.so) | Private AI meeting notes that stay on your computer |
+| [anarlog](https://github.com/fastrepl/anarlog) | Open-source local-first AI meeting notepad, MIT licensed, no bot joins your call |
 
 ## Alternative to Dropbox / Google Drive
 
@@ -273,6 +275,12 @@
 | Tool | What it does |
 | --- | --- |
 | [Immich](https://github.com/immich-app/immich) | Self-hosted photo and video library with face recognition, albums and auto-backup, an alternative to Google Photos |
+
+## Alternative to JetBrains Rider
+
+| Tool | What it does |
+| --- | --- |
+| [Passenger](https://github.com/Zaneris/passenger) | Free MIT C# and .NET IDE with step-back debugging, profiler and MCP for coding agents |
 
 ## Related Lists
 
