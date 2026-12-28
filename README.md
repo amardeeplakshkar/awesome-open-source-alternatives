@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-55-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-57-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 55 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 57 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 55 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 57 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -19,7 +19,7 @@
 - [Alternative to Figma](#alternative-to-figma) - 2 alternatives
 - [Alternative to Miro](#alternative-to-miro) - 1 alternative
 - [Alternative to Jira](#alternative-to-jira) - 2 alternatives
-- [Alternative to Microsoft Office](#alternative-to-microsoft-office) - 2 alternatives
+- [Alternative to Microsoft Office](#alternative-to-microsoft-office) - 3 alternatives
 - [Alternative to Slack / Zoom](#alternative-to-slack--zoom) - 4 alternatives
 - [Alternative to Discord](#alternative-to-discord) - 1 alternative
 - [Alternative to Granola](#alternative-to-granola) - 2 alternatives
@@ -49,6 +49,7 @@
 - [Alternative to Blender](#alternative-to-blender) - 1 alternative
 - [Alternative to Google Photos](#alternative-to-google-photos) - 1 alternative
 - [Alternative to JetBrains Rider](#alternative-to-jetbrains-rider) - 1 alternative
+- [Alternative to Claude 3D Builds](#alternative-to-claude-3d-builds) - 1 alternative
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -104,6 +105,7 @@
 | --- | --- |
 | [LibreOffice](https://www.libreoffice.org/) | Full office suite, Word-compatible |
 | [ONLYOFFICE](https://www.onlyoffice.com/) | Office editors with real-time collaboration |
+| [Everything](https://github.com/HeyPuter/everything) | Free MIT monorepo of 52 open-source apps, including Office, Photoshop, AutoCAD and Slack alternatives, that run in the browser |
 
 
 ## Alternative to Slack / Zoom
@@ -281,6 +283,12 @@
 | Tool | What it does |
 | --- | --- |
 | [Passenger](https://github.com/Zaneris/passenger) | Free MIT C# and .NET IDE with step-back debugging, profiler and MCP for coding agents |
+
+## Alternative to Claude 3D Builds
+
+| Tool | What it does |
+| --- | --- |
+| [Open Maker](https://github.com/afterlight-engineering/open-maker) | Free AGPL text-to-CAD for 3D printing that runs locally with your own coding agent, an alternative to Claude 3D Builds |
 
 ## Related Lists
 
