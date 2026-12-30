@@ -2,14 +2,14 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-open-source-alternatives/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-57-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-58-orange.svg)]()
 
 
-> Open-source alternatives to paid software: 57 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
+> Open-source alternatives to paid software: 58 free alternatives to Notion, Photoshop, Figma, Slack, Office and more. Curated, simple, and free to use - one line per entry, verified before listing.
 
 
 ## Why This List
-"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 57 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
+"Free alternative to Notion / Photoshop / Slack" is searched every day, forever. This list keeps 58 open-source alternatives in one place, and the one-line rule keeps it from becoming the giant, messy lists already out there.
 
 
 ## Contents
@@ -50,6 +50,7 @@
 - [Alternative to Google Photos](#alternative-to-google-photos) - 1 alternative
 - [Alternative to JetBrains Rider](#alternative-to-jetbrains-rider) - 1 alternative
 - [Alternative to Claude 3D Builds](#alternative-to-claude-3d-builds) - 1 alternative
+- [Alternative to Proloquo2Go](#alternative-to-proloquo2go) - 1 alternative
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -289,6 +290,12 @@
 | Tool | What it does |
 | --- | --- |
 | [Open Maker](https://github.com/afterlight-engineering/open-maker) | Free AGPL text-to-CAD for 3D printing that runs locally with your own coding agent, an alternative to Claude 3D Builds |
+
+## Alternative to Proloquo2Go
+
+| Tool | What it does |
+| --- | --- |
+| [BridgeAAC](https://github.com/BridgeAAC/core) | Free MIT open-source AAC communication app - tap pictures and words to speak, works offline with no accounts, on web, iOS, Android and desktop, an alternative to paid AAC apps that cost hundreds of dollars |
 
 ## Related Lists
 
