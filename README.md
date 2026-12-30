@@ -39,7 +39,7 @@
 - [Alternative to Vercel](#alternative-to-vercel) - 1 alternative
 - [Alternative to LangSmith](#alternative-to-langsmith) - 1 alternative
 - [Alternative to Intercom](#alternative-to-intercom) - 1 alternative
- - [Alternative to Zendesk](#alternative-to-zendesk) - 1 alternative
+- [Alternative to Zendesk](#alternative-to-zendesk) - 1 alternative
 - [Alternative to OpenAI Skydive](#alternative-to-openai-skydive) - 3 alternatives
 - [Alternative to Arc](#alternative-to-arc) - 1 alternative
 - [Alternative to UU Remote](#alternative-to-uu-remote) - 1 alternative
@@ -292,16 +292,16 @@
 
 ## Related Lists
 
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free tools with no account
-- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - best Chrome and Firefox extensions
-- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - free photos, icons and fonts
-- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting for side projects
-- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - tools for a great GitHub profile
-- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - project ideas to finish this weekend
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents
-- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - run LLMs locally on your own hardware
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 97 free developer tools
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 70 free AI tools
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 200 free tools with no account
+- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 58 browser extensions
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 47 free design resources
+- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 41 free hosting services
+- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 45 GitHub profile tools
+- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 46 weekend project ideas
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents
+- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - 62 tools to run LLMs locally
 
 ## Contributing
 
