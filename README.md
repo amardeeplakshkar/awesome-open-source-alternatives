@@ -207,6 +207,7 @@
 | Tool | What it does |
 | --- | --- |
 | [Crewtavo](https://crewtavo.com/) | Free AGPL field service software for quotes, scheduling, crews and invoicing that you self-host, with no per-seat fees |
+| [obop](https://github.com/SpaceCorps/obop) | Free, self-hosted software for service teams to prepare quotes, schedule visits, track hours and issue invoices |
 
 ## Alternative to Vercel
 
